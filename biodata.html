@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biodata — Nabil Rafif</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+ 
+  <div class="grain"></div>
+ 
+  <header>
+    <nav>
+      <span class="nav-logo">N · R</span>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html" class="active">Biodata</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="hobi.html">Hobi</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <main style="max-width:1200px; margin:0 auto; padding:0 2rem;">
+ 
+    <div class="page-hero">
+      <h1>Formulir Biodata</h1>
+      <p>Silakan lengkapi data diri kamu</p>
+    </div>
+ 
+    <div class="form-container">
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Data Diri Mahasiswa</legend>
+ 
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" value="Nabil Rafif" placeholder="Masukkan nama lengkap" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="nim">NIM</label>
+            <input type="text" id="nim" name="nim" value="20240140062" placeholder="Masukkan NIM" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="contoh@mail.umy.ac.id" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="ttl">Tempat, Tanggal Lahir</label>
+            <input type="text" id="ttl" name="ttl" placeholder="Kota, DD/MM/YYYY" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="alamat">Alamat</label>
+            <input type="text" id="alamat" name="alamat" placeholder="Alamat lengkap" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="prodi">Program Studi</label>
+            <select id="prodi" name="prodi">
+              <option value="">— Pilih Prodi —</option>
+              <option value="informatika" selected>Informatika</option>
+              <option value="sistem-informasi">Sistem Informasi</option>
+              <option value="teknik-elektro">Teknik Elektro</option>
+            </select>
+          </div>
+ 
+          <div class="form-group">
+            <label>Jenis Kelamin</label>
+            <div class="radio-group">
+              <label>
+                <input type="radio" name="jk" value="laki-laki" checked />
+                Laki-laki
+              </label>
+              <label>
+                <input type="radio" name="jk" value="perempuan" />
+                Perempuan
+              </label>
+            </div>
+          </div>
+ 
+          <div class="form-group">
+            <label>Bahasa Pemrograman yang Dikuasai</label>
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="lang" value="html" checked />
+                HTML & CSS
+              </label>
+              <label>
+                <input type="checkbox" name="lang" value="js" />
+                JavaScript
+              </label>
+              <label>
+                <input type="checkbox" name="lang" value="python" />
+                Python
+              </label>
+              <label>
+                <input type="checkbox" name="lang" value="php" />
+                PHP
+              </label>
+            </div>
+          </div>
+ 
+          <div class="form-group">
+            <label for="kota">Kota Asal</label>
+            <select id="kota" name="kota">
+              <option value="">— Pilih Kota —</option>
+              <option value="yogyakarta">Yogyakarta</option>
+              <option value="semarang">Semarang</option>
+              <option value="bandung">Bandung</option>
+              <option value="jakarta">Jakarta</option>
+              <option value="surabaya">Surabaya</option>
+              <option value="lainnya">Lainnya</option>
+            </select>
+          </div>
+ 
+          <div class="form-group">
+            <label for="pesan">Cerita Singkat tentang Dirimu</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis sesuatu tentang dirimu..."></textarea>
+          </div>
+ 
+          <div class="form-group">
+            <label for="ig">Link Instagram</label>
+            <input type="text" id="ig" name="ig" value="https://www.instagram.com/nbilrf_/" />
+          </div>
+ 
+          <div class="form-group">
+            <label for="tt">Link TikTok</label>
+            <input type="text" id="tt" name="tt" value="https://www.tiktok.com/@aaabbbbiiilllll" />
+          </div>
+ 
+          <input type="submit" value="Simpan Biodata" class="btn-submit" />
+        </fieldset>
+      </form>
+ 
+      <a href="index.html" class="btn-back">← Kembali ke Home</a>
+    </div>
+ 
+  </main>
+ 
+  <footer>
+    <p>© 2024 Nabil Rafif · Pemrograman Web · UMY</p>
+  </footer>
+ 
+</body>
+</html>
